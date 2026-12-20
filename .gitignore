@@ -24,3 +24,7 @@ Thumbs.db
 
 # Local build tracker (not published)
 task.md
+
+# local AI assistant notes
+CLAUDE.md
+.claude/
